@@ -29,6 +29,7 @@ Es gibt von mir die weiteren Schwesterseiten im Kontext Informatik/KI: [Digitale
 - [Kinder und Jugendliche](#kinder-und-jugendliche)
 - [Vor Eintritt in ein Bachelorstudium](#vor-eintritt-in-ein-bachelorstudium)
 - [Vor Eintritt in ein Informatik- oder KI-Studium](#vor-eintritt-in-ein-informatik--oder-ki-studium)
+- [Schwesterseiten](#schwesterseiten)
 - [Footer](#footer)
 
 <!-- tocstop -->
