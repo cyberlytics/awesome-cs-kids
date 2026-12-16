@@ -103,7 +103,7 @@ Es gibt von mir die weiteren Schwesterseiten im Kontext Informatik/KI: [Digitale
 	- Programmierung: **[Scratch](https://scratch.mit.edu/)** (MIT), [Code it!](https://code-it-studio.de/), [Code Combat](https://codecombat.com/)
 	- KI: **[LearningML](https://web.learningml.org/)** ([download](https://web.learningml.org/learningml-desktop))
 	- Einplatinencomputer:
-		- **[Raspberry Pi](https://tutorials-raspberrypi.de/13-tolle-raspberry-pi-projekte-fuer-kinder-jugendliche/)**
+		- **[Raspberry Pi](https://tutorials-raspberrypi.de/13-tolle-raspberry-pi-projekte-fuer-kinder-jugendliche/)** ([GPIO-Pinout zum Anklicken](https://raspberry.tips/raspberry-pi-gpio-pinout))
 		- **[Arduino](https://kinderprogrammieren.de/ratgeber/arduino-fuer-kinder-ratgeber-fuer-einstieg/)** ([Open Roberta Lab](https://lab.open-roberta.org/))
 		- dt. **[Calliope Mini](https://calliope.cc/)** ([Anleitungen](https://calliopemini.info/), Microsoft [MakeCode](https://makecode.calliope.cc/))
 	- Löt-Bausätze: [Regenbogen-Schmetterling](https://shop.blinkyparts.com/de/Regenbogen-Schmetterling-Wunderbarer-Halsschmuck-und-einfacher-Bausatz/blink232742), [Blinkenrocket](https://shop.blinkyparts.com/de/Blinkenrocket-Mini-Loet-und-Programmierbausatz-fuer-Jugendliche-und-Neugierige/blink23156.4), uvm.
